@@ -1,12 +1,10 @@
-export default function ProveedoresList() {
+function ProveedoresList() {
   return (
-    <section>
-      <h2>Lista de Proveedores</h2>
-      <ul>
-        <li>Proveedor 1</li>
-        <li>Proveedor 2</li>
-        <li>Proveedor 3</li>
-      </ul>
-    </section>
+    <div style={{ padding: '2rem' }}>
+      <h1>Proveedores</h1>
+      <p>Listado de proveedores</p>
+    </div>
   );
 }
+
+export default ProveedoresList;

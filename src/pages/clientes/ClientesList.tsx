@@ -1,12 +1,10 @@
-export default function ClientesList() {
+function ClientesList() {
   return (
-    <section>
-      <h2>Lista de Clientes</h2>
-      <ul>
-        <li>Cliente 1</li>
-        <li>Cliente 2</li>
-        <li>Cliente 3</li>
-      </ul>
-    </section>
+    <div style={{ padding: '2rem' }}>
+      <h1>Clientes</h1>
+      <p>Listado de clientes</p>
+    </div>
   );
 }
+
+export default ClientesList;

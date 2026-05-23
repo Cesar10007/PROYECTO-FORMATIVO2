@@ -1,12 +1,10 @@
-export default function IngredientesList() {
+function IngredientesList() {
   return (
-    <section>
-      <h2>Lista de Ingredientes</h2>
-      <ul>
-        <li>Ingrediente 1</li>
-        <li>Ingrediente 2</li>
-        <li>Ingrediente 3</li>
-      </ul>
-    </section>
+    <div style={{ padding: '2rem' }}>
+      <h1>Ingredientes</h1>
+      <p>Listado de ingredientes</p>
+    </div>
   );
 }
+
+export default IngredientesList;

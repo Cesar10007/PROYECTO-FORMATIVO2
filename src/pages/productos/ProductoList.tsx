@@ -1,12 +1,10 @@
-export default function ProductosList() {
+function ProductosList() {
   return (
-    <section>
-      <h2>Lista de Productos</h2>
-      <ul>
-        <li>Producto 1</li>
-        <li>Producto 2</li>
-        <li>Producto 3</li>
-      </ul>
-    </section>
+    <div style={{ padding: '2rem' }}>
+      <h1>Productos</h1>
+      <p>Listado de productos</p>
+    </div>
   );
 }
+
+export default ProductosList;

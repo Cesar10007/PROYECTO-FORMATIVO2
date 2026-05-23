@@ -1,12 +1,10 @@
-export default function PedidosList() {
+function PedidosList() {
   return (
-    <section>
-      <h2>Lista de Pedidos</h2>
-      <ul>
-        <li>Pedido 1</li>
-        <li>Pedido 2</li>
-        <li>Pedido 3</li>
-      </ul>
-    </section>
+    <div style={{ padding: '2rem' }}>
+      <h1>Pedidos</h1>
+      <p>Listado de pedidos</p>
+    </div>
   );
 }
+
+export default PedidosList;
